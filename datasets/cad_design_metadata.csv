@@ -1,0 +1,6 @@
+CAD_File_ID,Product_ID,CAD_File_Name,CAD_System,CAD_File_Type,CAD_Revision,Created_By,Created_Date,Last_Modified_Date,File_Reference,File_Size_MB,Lifecycle_Status
+CAD-001,P-100,P-100_Industrial_Centrifugal_Pump_Rev-B.prt,Siemens NX,3D Part/Assembly,Rev-B,DES-001,2025-01-10,2025-01-20,/CAD/Products/P-100/Rev-B,10.8,Released
+CAD-002,P-200,P-200_Industrial_Electric_Motor_Rev-B.prt,Siemens NX,3D Part/Assembly,Rev-B,DES-002,2025-02-10,2025-02-20,/CAD/Products/P-200/Rev-B,13.1,Released
+CAD-003,P-300,P-300_Industrial_Gearbox_Rev-C.prt,Siemens NX,3D Part/Assembly,Rev-C,DES-003,2025-03-10,2025-03-20,/CAD/Products/P-300/Rev-C,15.4,Released
+CAD-004,P-400,P-400_Hydraulic_Control_Valve_Rev-A.prt,Siemens NX,3D Part/Assembly,Rev-A,DES-004,2025-04-10,2025-04-20,/CAD/Products/P-400/Rev-A,17.7,Released
+CAD-005,P-500,P-500_Heavy_Duty_Pump_Assembly_Rev-B.prt,Siemens NX,3D Part/Assembly,Rev-B,DES-005,2025-05-10,2025-05-20,/CAD/Products/P-500/Rev-B,20.0,In Work

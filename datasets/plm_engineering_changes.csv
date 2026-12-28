@@ -1,0 +1,7 @@
+ECN_ID,Product_ID,Change_Title,Change_Type,Affected_Material_ID,Previous_Revision,New_Revision,Change_Reason,Priority,Request_Date,Approval_Date,Implementation_Date,Change_Status,Requested_By,Approved_By,Impact_Area,Is_Implemented
+ECN-001,P-100,Impeller Design Modification,Design,MAT-002,A,B,Reduce vibration and improve hydraulic performance,High,2025-01-12,2025-01-22,2025-02-01,Implemented,ENG-004,ENG-001,Design;Manufacturing;Quality,True
+ECN-002,P-100,Mechanical Seal Material Upgrade,Material,MAT-004,B,C,Improve sealing performance and reduce leakage,Medium,2025-04-10,,,Pending Approval,ENG-005,,Engineering;Quality;Procurement,False
+ECN-003,P-200,Motor Winding Specification Improvement,Design,MAT-007,A,B,Improve thermal performance,High,2025-03-15,2025-03-24,2025-04-10,Implemented,ENG-003,ENG-002,Design;Manufacturing;Quality,True
+ECN-004,P-300,Gear Material Improvement,Material,MAT-008,B,C,Improve wear resistance and durability,Medium,2025-06-05,2025-06-17,2025-07-01,Implemented,ENG-005,ENG-002,Procurement;Manufacturing;Quality,True
+ECN-005,P-400,Spool Tolerance Improvement,Quality,MAT-011,A,B,Reduce internal leakage and improve valve performance,High,2025-08-12,,,Pending Approval,ENG-007,,Engineering;Quality;Manufacturing,False
+ECN-006,P-500,Pump Assembly Optimization,Process,MAT-016,A,B,Reduce assembly time and improve coupling alignment,Medium,2025-09-10,2025-09-20,2025-10-15,Implemented,ENG-004,ENG-001,Engineering;Manufacturing,True

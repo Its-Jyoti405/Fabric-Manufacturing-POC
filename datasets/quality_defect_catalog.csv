@@ -1,0 +1,6 @@
+Defect_ID,Defect_Name,Defect_Category,Severity,Description,Corrective_Action
+DEF-001,Dimensional Out of Tolerance,Dimensional,Medium,Dimensional Out of Tolerance observed during manufacturing inspection,Review process parameters and perform corrective rework
+DEF-002,Surface Finish Defect,Surface,Low,Surface Finish Defect observed during manufacturing inspection,Review process parameters and perform corrective rework
+DEF-003,Leakage Test Failure,Functional,High,Leakage Test Failure observed during manufacturing inspection,Review process parameters and perform corrective rework
+DEF-004,Assembly Misalignment,Assembly,High,Assembly Misalignment observed during manufacturing inspection,Review process parameters and perform corrective rework
+DEF-005,Electrical Insulation Failure,Electrical,Critical,Electrical Insulation Failure observed during manufacturing inspection,Review process parameters and perform corrective rework

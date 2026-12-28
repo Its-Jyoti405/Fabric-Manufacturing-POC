@@ -1,0 +1,6 @@
+Product_ID,Product_Name,Product_Category,Product_Type,Lifecycle_Status,Current_Revision,Plant_ID,Product_Description,Created_Date,Is_Active
+P-100,Industrial Centrifugal Pump,Pump,Finished Good,Released,Rev-B,PLT-001,Industrial Centrifugal Pump designed for industrial applications,2024-12-01,True
+P-200,Industrial Electric Motor,Motor,Finished Good,Released,Rev-B,PLT-001,Industrial Electric Motor designed for industrial applications,2024-12-01,True
+P-300,Industrial Gearbox,Power Transmission,Finished Good,Released,Rev-C,PLT-001,Industrial Gearbox designed for industrial applications,2024-12-01,True
+P-400,Hydraulic Control Valve,Hydraulics,Finished Good,Released,Rev-A,PLT-001,Hydraulic Control Valve designed for industrial applications,2024-12-01,True
+P-500,Heavy Duty Pump Assembly,Pump,Finished Good,In Production,Rev-B,PLT-001,Heavy Duty Pump Assembly designed for industrial applications,2024-12-01,True

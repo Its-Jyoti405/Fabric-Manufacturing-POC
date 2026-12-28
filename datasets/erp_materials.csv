@@ -1,0 +1,21 @@
+Material_ID,Material_Name,Material_Category,Material_Type,Base_UOM,Preferred_Supplier_ID,Standard_Cost_INR,Lead_Time_Days,Safety_Stock,Reorder_Point,Status
+MAT-001,Cast Iron Pump Housing,Casting,Component,EA,SUP-001,4200,7,25,40,Active
+MAT-002,Stainless Steel Impeller,Machined Part,Component,EA,SUP-002,1850,12,20,35,Active
+MAT-003,Pump Shaft,Precision Machined,Component,EA,SUP-002,980,10,30,50,Active
+MAT-004,Mechanical Seal,Seal,Component,EA,SUP-006,460,8,50,80,Active
+MAT-005,Ball Bearing 6205,Bearing,Component,EA,SUP-003,310,5,100,150,Active
+MAT-006,Electric Motor 5HP,Electrical,Component,EA,SUP-004,12800,14,8,12,Active
+MAT-007,Copper Winding Wire,Electrical,Raw Material,KG,SUP-004,720,18,25,40,Active
+MAT-008,Steel Gear Blank,Metal,Component,EA,SUP-005,2150,12,15,25,Active
+MAT-009,Gear Set,Machined Part,Component,EA,SUP-002,6400,10,10,15,Active
+MAT-010,Hydraulic Valve Body,Casting,Component,EA,SUP-001,5600,15,12,20,Active
+MAT-011,Control Spool,Precision Part,Component,EA,SUP-007,1750,9,20,30,Active
+MAT-012,O-Ring Seal,Seal,Component,EA,SUP-006,28,6,150,250,Active
+MAT-013,Fastener M10,Fastener,Raw Material,EA,SUP-008,18,4,500,800,Active
+MAT-014,Mild Steel Plate,Metal,Raw Material,KG,SUP-005,95,12,100,150,Active
+MAT-015,Aluminum Housing,Casting,Component,EA,SUP-001,2400,10,15,25,Active
+MAT-016,Coupling Assembly,Mechanical,Component,EA,SUP-002,1600,8,12,20,Active
+MAT-017,Gasket Sheet,Sealing,Raw Material,M,SUP-006,210,7,80,120,Active
+MAT-018,Rotor Assembly,Electrical,Component,EA,SUP-004,4850,12,10,15,Active
+MAT-019,Sensor Assembly,Electronics,Component,EA,SUP-007,1250,10,20,30,Active
+MAT-020,Paint & Coating,Consumable,Consumable,LTR,SUP-005,145,5,30,45,Active

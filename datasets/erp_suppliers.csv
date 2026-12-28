@@ -1,0 +1,9 @@
+Supplier_ID,Supplier_Name,City,State,Country,Supplier_Category,Rating,Payment_Terms,Status
+SUP-001,Precision Castings India,Pune,Maharashtra,India,Casting,3.6,Net 30,Active
+SUP-002,MechPro Components,Nashik,Maharashtra,India,Machined Components,3.9,Net 30,Active
+SUP-003,SKF Industrial Supply,Mumbai,Maharashtra,India,Bearings,4.2,Net 30,Active
+SUP-004,ElectroDrive Systems,Pune,Maharashtra,India,Electrical,4.5,Net 30,Active
+SUP-005,SteelWorks Maharashtra,Kolhapur,Maharashtra,India,Steel & Metals,3.6,Net 30,Active
+SUP-006,SealTech Industries,Aurangabad,Maharashtra,India,Seals,3.9,Net 30,Active
+SUP-007,Hydraulics Components India,Pune,Maharashtra,India,Hydraulic Components,4.2,Net 30,Active
+SUP-008,FastenRight Engineering,Nashik,Maharashtra,India,Fasteners,4.5,Net 30,Active
